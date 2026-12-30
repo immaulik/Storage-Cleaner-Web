@@ -13,6 +13,9 @@
 <meta property="og:image" content="https://immaulik.github.io/Storage-Cleaner-Web/assets/img/og.jpg">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/style.css">
+<!-- The Android app opens pages with ?app=1 and has its own header. -->
+<style>.in-app .top { display: none; }</style>
+<script>if (new URLSearchParams(location.search).get('app') === '1') document.documentElement.classList.add('in-app');</script>
 </head>
 <body>
 <a class="skip" href="404.html#main">Skip to content</a>
